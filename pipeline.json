@@ -1,0 +1,16 @@
+{
+  "pipeline": [
+    {
+      "type": "readers.ept",
+      "filename": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MN_CentralMissRiver_4_B22/ept.json",
+      "bounds": "([-10390000, -10374000], [5604000, 5630000])",
+      "threads": 16
+    },
+    {
+      "type": "writers.las",
+      "filename": "minneapolis.laz",
+      "compression": "laszip",
+      "extra_dims": "all"
+    }
+  ]
+}
